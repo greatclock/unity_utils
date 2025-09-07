@@ -1,0 +1,17 @@
+{
+    "name": "GreatClock.Utils.Editor",
+    "references": [
+        "GUID:902decf7fe04c4144b84817b7babd787"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
